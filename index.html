@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complaint Classifier</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>AI-based Customer Complaint Handling System</h1>
+            <p class="subtitle">Enter your complaint to automatically categorise and generate reply</p>
+        </header>
+
+        <div class="main-content">
+            <div class="input-section">
+                <label for="complaint-input">Enter your complaint:</label>
+                <textarea 
+                    id="complaint-input" 
+                    placeholder="Type your complaint here... (e.g., 'My order was delayed and the product arrived damaged')"
+                    rows="6"
+                ></textarea>
+                <button id="classify-btn" onclick="classifyComplaint()">
+                    <span class="btn-text">Classify Complaint</span>
+                    <span class="btn-loader" style="display: none;">⏳ Processing...</span>
+                </button>
+            </div>
+
+            <div id="results-section" class="results-section" style="display: none;">
+                <h2>Classification Results</h2>
+                <div id="categories-container" class="categories-container"></div><br>
+
+                <div id="reply-section" class="reply-section">
+                    <h2>Generated Reply</h2>
+                    <p id="reply-text"></p>
+                </div>
+            </div>
+
+            <div id="error-message" class="error-message" style="display: none;"></div>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
